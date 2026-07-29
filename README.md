@@ -42,7 +42,7 @@ This project performs end-to-end exploratory data analysis (EDA) on real-world p
 
 ```
 ├── Sports_analysis_project.ipynb   # Main analysis notebook
-├── players_data-2024_2025.csv      # Raw dataset
+├── players_data-2024_2025.csv      # Raw dataset which i downloaded from the source
 ├── requirements.txt                # Python dependencies
 └── README.md
 ```
