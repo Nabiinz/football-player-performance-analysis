@@ -45,6 +45,7 @@ This project performs end-to-end exploratory data analysis (EDA) on real-world p
 ├── players_data-2024_2025.csv      # Raw dataset which i downloaded from the source
 ├── requirements.txt                # Python dependencies
 └── README.md
+└── cleaned_playerlist.csv          # this csv contains selected 32 columns from 432 columns (selected for this analysis)
 ```
 
 ## ▶️ How to Run
